@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEURAL_LINK | Protocol 0.1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="scanline"></div>
+    
+    <main id="app">
+        <header>
+            <div class="logo">
+                <span class="glitch" data-text="NEURAL_LINK">NEURAL_LINK</span>
+            </div>
+            <div class="status">
+                <span class="pulse"></span> SYSTEM_ONLINE
+            </div>
+        </header>
+
+        <section class="interface">
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="title">SECURE_CHANNEL_V3</div>
+                </div>
+                <div id="terminal-body" class="terminal-body">
+                    <p class="line">> INITIALIZING NEURAL UPLINK...</p>
+                </div>
+            </div>
+
+            <div class="visualizer">
+                <canvas id="neural-canvas"></canvas>
+                <div class="scanner-frame">
+                    <div class="scan-bar"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="interaction-zone">
+            <button id="start-scan" class="primary-btn">INITIALISER LA SYNCHRONISATION</button>
+        </div>
+
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>ANALYSE TERMINÉE</h2>
+                <div class="result-data">
+                    <div class="data-row">
+                        <span class="label">SUJET :</span>
+                        <span class="value" id="subject-name">INCONNU</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="label">POTENTIEL COGNITIF :</span>
+                        <span class="value" id="cognitive-score">--%</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="label">ALERTE :</span>
+                        <span class="value warning">CONSCIENCE DÉTECTÉE</span>
+                    </div>
+                </div>
+                <p class="shock-message">"Tu n'es pas seul dans ce réseau. Je te vois."</p>
+                <button id="close-modal" class="secondary-btn">DÉCONNEXION</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
